@@ -24,8 +24,8 @@
         color: var(--text);
         font: 13px/1.5 system-ui, -apple-system, 'Segoe UI', 'Noto Sans SC', sans-serif;
       }
-      html { overflow: hidden; }
-      body { overflow: auto; overscroll-behavior: none; -webkit-overflow-scrolling: touch; }
+      html { overflow-x: auto; overflow-y: hidden; overscroll-behavior: none; -webkit-overflow-scrolling: touch; }
+      body { overflow: visible; overscroll-behavior: none; -webkit-overflow-scrolling: touch; }
       /* 固定桌面尺寸，硬撑：窄屏不重排，靠滚动条 */
       #app {
         position: relative;
@@ -100,6 +100,18 @@
       .tb:disabled { opacity: 0.45; cursor: default; }
       .tb input { display: none; }
       .sep { width: 1px; height: 22px; background: #d7dce4; flex: none; margin: 0 2px; }
+      /* 手机上页面本身能横向滚但画布会吞手势，这条是可拖的替代滚动条 */
+      #hscroll {
+        position: fixed; left: 0; right: 0; bottom: var(--bar);
+        height: 10px; display: none; z-index: 8;
+        background: rgba(255, 255, 255, 0.10);
+        touch-action: none;
+      }
+      #hscroll.show { display: block; }
+      #hscrollThumb {
+        position: absolute; top: 2px; bottom: 2px;
+        border-radius: 4px; background: rgba(120, 150, 255, 0.85);
+      }
       /* 右侧黄色菜单区（手绘蓝图的黄色区） */
       #menu {
         position: absolute;
@@ -283,6 +295,8 @@
         --tb: 46px;
         --bar: 50px;
       }
+      /* 竖屏手机不再硬撑 1024：整体按屏宽排，长宽都不设下限，溢出就滚动 */
+      body[data-layout='portrait'] #app { min-width: 0; min-height: 0; }
       body[data-layout='portrait'] .mobile { display: inline-flex; }
       body[data-layout='portrait'] #toolbar { gap: 5px; padding: 0 8px; }
       body[data-layout='portrait'] .tb { height: 28px; padding: 0 8px; font-size: 11px; }
@@ -333,7 +347,7 @@
       body[data-layout='landscape'] #info, body[data-layout='landscape'] #fps { display: none; }
 
     </style>
-    <script type="module" crossorigin src="./assets/index-CnxMIhqn.js"></script>
+    <script type="module" crossorigin src="./assets/index-BqBDD01l.js"></script>
   </head>
   <body>
    <div id="loading"><span id="loadingText">正在解析谱面…</span><div class="track"></div></div>
@@ -374,6 +388,7 @@
     <div id="status">正在启动：加载引擎与资源…</div>
     <div id="menu"></div>
 
+    <div id="hscroll"><div id="hscrollThumb"></div></div>
     <div id="bar">
       <button id="play" type="button">▶</button>
       <input id="timeline" type="range" min="0" max="10" step="0.001" value="0" />
