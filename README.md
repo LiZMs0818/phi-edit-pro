@@ -1,8 +1,8 @@
-# Phigros Charter
+# Phi Edit Pro
 
 网页版 Phigros 谱面编辑器（TypeScript + Vite + PixiJS，自带 WebGL2 兜底渲染）。
 
-在线使用：https://lizms0818.github.io/phigros-charter/
+在线使用：https://lizms0818.github.io/phi-edit-pro/
 
 ## 功能
 - 官方 formatVersion 3 谱面解析（噪域/判定线/事件按官方坐标与缓动换算）
