@@ -1,0 +1,540 @@
+{
+ "BPMList": [
+  {
+   "startTime": [
+    0,
+    0,
+    1
+   ],
+   "bpm": 120
+  }
+ ],
+ "judgeLineList": [
+  {
+   "Group": 0,
+   "Name": "main",
+   "Texture": "line.png",
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "eventLayers": [
+    {
+     "speedEvents": [
+      {
+       "startTime": [
+        0,
+        0,
+        1
+       ],
+       "endTime": [
+        0,
+        0,
+        1
+       ],
+       "start": 1,
+       "end": 1,
+       "easingType": 1,
+       "easingLeft": 0,
+       "easingRight": 1,
+       "bezier": 0,
+       "bezierPoints": [
+        0,
+        0,
+        1,
+        1
+       ],
+       "isDisabled": false
+      }
+     ],
+     "alphaEvents": [
+      {
+       "startTime": [
+        0,
+        0,
+        1
+       ],
+       "endTime": [
+        0,
+        0,
+        1
+       ],
+       "start": 255,
+       "end": 255,
+       "easingType": 1,
+       "easingLeft": 0,
+       "easingRight": 1,
+       "bezier": 0,
+       "bezierPoints": [
+        0,
+        0,
+        1,
+        1
+       ],
+       "isDisabled": false
+      }
+     ]
+    },
+    {
+     "moveXEvents": [
+      {
+       "startTime": [
+        0,
+        0,
+        1
+       ],
+       "endTime": [
+        12,
+        0,
+        1
+       ],
+       "start": 0,
+       "end": 0,
+       "easingType": 1,
+       "easingLeft": 0,
+       "easingRight": 1,
+       "bezier": 0,
+       "bezierPoints": [
+        0,
+        0,
+        1,
+        1
+       ],
+       "isDisabled": false
+      }
+     ],
+     "rotateEvents": [
+      {
+       "startTime": [
+        8,
+        0,
+        1
+       ],
+       "endTime": [
+        12,
+        0,
+        1
+       ],
+       "start": 0,
+       "end": 6,
+       "easingType": 2,
+       "easingLeft": 0,
+       "easingRight": 1,
+       "bezier": 0,
+       "bezierPoints": [
+        0,
+        0,
+        1,
+        1
+       ],
+       "isDisabled": false
+      }
+     ]
+    }
+   ],
+   "father": -1,
+   "isCover": 1,
+   "zOrder": 0,
+   "rotateWithFather": true,
+   "notes": [
+    {
+     "type": 1,
+     "above": 1,
+     "startTime": [
+      2,
+      0,
+      1
+     ],
+     "endTime": [
+      2,
+      0,
+      1
+     ],
+     "positionX": 0,
+     "yOffset": 0,
+     "size": 1.0,
+     "speed": 1.0,
+     "isFake": 0,
+     "visibleTime": 999999,
+     "alpha": 255
+    },
+    {
+     "type": 1,
+     "above": 1,
+     "startTime": [
+      3,
+      0,
+      1
+     ],
+     "endTime": [
+      3,
+      0,
+      1
+     ],
+     "positionX": 0,
+     "yOffset": 0,
+     "size": 1.0,
+     "speed": 1.0,
+     "isFake": 0,
+     "visibleTime": 999999,
+     "alpha": 255
+    },
+    {
+     "type": 4,
+     "above": 1,
+     "startTime": [
+      4,
+      0,
+      1
+     ],
+     "endTime": [
+      4,
+      0,
+      1
+     ],
+     "positionX": -200,
+     "yOffset": 0,
+     "size": 1.0,
+     "speed": 1.0,
+     "isFake": 0,
+     "visibleTime": 999999,
+     "alpha": 255
+    },
+    {
+     "type": 1,
+     "above": 1,
+     "startTime": [
+      5,
+      0,
+      1
+     ],
+     "endTime": [
+      5,
+      0,
+      1
+     ],
+     "positionX": 0,
+     "yOffset": 0,
+     "size": 1.0,
+     "speed": 1.0,
+     "isFake": 0,
+     "visibleTime": 999999,
+     "alpha": 255
+    },
+    {
+     "type": 2,
+     "above": 1,
+     "startTime": [
+      6,
+      0,
+      1
+     ],
+     "endTime": [
+      8,
+      0,
+      1
+     ],
+     "positionX": 0,
+     "yOffset": 0,
+     "size": 1.0,
+     "speed": 1.0,
+     "isFake": 0,
+     "visibleTime": 999999,
+     "alpha": 255
+    },
+    {
+     "type": 3,
+     "above": 1,
+     "startTime": [
+      9,
+      0,
+      1
+     ],
+     "endTime": [
+      9,
+      0,
+      1
+     ],
+     "positionX": 0,
+     "yOffset": 0,
+     "size": 1.0,
+     "speed": 1.0,
+     "isFake": 0,
+     "visibleTime": 999999,
+     "alpha": 255
+    },
+    {
+     "type": 4,
+     "above": 0,
+     "startTime": [
+      10,
+      0,
+      1
+     ],
+     "endTime": [
+      10,
+      0,
+      1
+     ],
+     "positionX": 150,
+     "yOffset": 0,
+     "size": 1.0,
+     "speed": 1.0,
+     "isFake": 0,
+     "visibleTime": 999999,
+     "alpha": 255
+    },
+    {
+     "type": 1,
+     "above": 0,
+     "startTime": [
+      11,
+      0,
+      1
+     ],
+     "endTime": [
+      11,
+      0,
+      1
+     ],
+     "positionX": 0,
+     "yOffset": 0,
+     "size": 1.0,
+     "speed": 1.0,
+     "isFake": 0,
+     "visibleTime": 999999,
+     "alpha": 255
+    }
+   ]
+  },
+  {
+   "Group": 0,
+   "Name": "child",
+   "Texture": "line.png",
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "eventLayers": [
+    {
+     "speedEvents": [
+      {
+       "startTime": [
+        0,
+        0,
+        1
+       ],
+       "endTime": [
+        0,
+        0,
+        1
+       ],
+       "start": 1,
+       "end": 1,
+       "easingType": 1,
+       "easingLeft": 0,
+       "easingRight": 1,
+       "bezier": 0,
+       "bezierPoints": [
+        0,
+        0,
+        1,
+        1
+       ],
+       "isDisabled": false
+      }
+     ],
+     "alphaEvents": [
+      {
+       "startTime": [
+        0,
+        0,
+        1
+       ],
+       "endTime": [
+        4,
+        0,
+        1
+       ],
+       "start": 255,
+       "end": 255,
+       "easingType": 1,
+       "easingLeft": 0,
+       "easingRight": 1,
+       "bezier": 0,
+       "bezierPoints": [
+        0,
+        0,
+        1,
+        1
+       ],
+       "isDisabled": false
+      },
+      {
+       "startTime": [
+        12,
+        0,
+        1
+       ],
+       "endTime": [
+        16,
+        0,
+        1
+       ],
+       "start": 255,
+       "end": 0,
+       "easingType": 2,
+       "easingLeft": 0,
+       "easingRight": 1,
+       "bezier": 0,
+       "bezierPoints": [
+        0,
+        0,
+        1,
+        1
+       ],
+       "isDisabled": false
+      }
+     ]
+    },
+    {
+     "moveYEvents": [
+      {
+       "startTime": [
+        0,
+        0,
+        1
+       ],
+       "endTime": [
+        16,
+        0,
+        1
+       ],
+       "start": -300,
+       "end": 300,
+       "easingType": 6,
+       "easingLeft": 0,
+       "easingRight": 1,
+       "bezier": 0,
+       "bezierPoints": [
+        0,
+        0,
+        1,
+        1
+       ],
+       "isDisabled": false
+      }
+     ]
+    }
+   ],
+   "father": -1,
+   "isCover": 1,
+   "zOrder": 1,
+   "rotateWithFather": true,
+   "notes": [
+    {
+     "type": 1,
+     "above": 1,
+     "startTime": [
+      12,
+      0,
+      1
+     ],
+     "endTime": [
+      12,
+      0,
+      1
+     ],
+     "positionX": 0,
+     "yOffset": 0,
+     "size": 1.0,
+     "speed": 1.0,
+     "isFake": 0,
+     "visibleTime": 999999,
+     "alpha": 255
+    },
+    {
+     "type": 1,
+     "above": 0,
+     "startTime": [
+      13,
+      0,
+      1
+     ],
+     "endTime": [
+      13,
+      0,
+      1
+     ],
+     "positionX": 0,
+     "yOffset": 0,
+     "size": 1.0,
+     "speed": 1.0,
+     "isFake": 0,
+     "visibleTime": 999999,
+     "alpha": 255
+    },
+    {
+     "type": 2,
+     "above": 1,
+     "startTime": [
+      14,
+      0,
+      1
+     ],
+     "endTime": [
+      16,
+      0,
+      1
+     ],
+     "positionX": 0,
+     "yOffset": 0,
+     "size": 1.0,
+     "speed": 1.0,
+     "isFake": 0,
+     "visibleTime": 999999,
+     "alpha": 255
+    }
+   ]
+  }
+ ],
+ "blockAreaList": [
+  {
+   "bottomLeftPercentage": [
+    0.25,
+    0.35
+   ],
+   "topRightPercentage": [
+    0.75,
+    0.65
+   ],
+   "appearTime": [
+    4,
+    0,
+    1
+   ],
+   "enableTime": [
+    6,
+    0,
+    1
+   ],
+   "disableTime": [
+    10,
+    0,
+    1
+   ],
+   "disappearTime": [
+    12,
+    0,
+    1
+   ],
+   "rotation": 0,
+   "isSubtract": false
+  }
+ ],
+ "META": {
+  "name": "演示谱面",
+  "level": "DEMO"
+ },
+ "offset": 0
+}
