@@ -330,7 +330,7 @@
       body[data-layout='landscape'] #info, body[data-layout='landscape'] #fps { display: none; }
 
     </style>
-    <script type="module" crossorigin src="./assets/index-CsEI6lR3.js"></script>
+    <script type="module" crossorigin src="./assets/index-BOyuxgE4.js"></script>
   </head>
   <body>
    <div id="loading"><span id="loadingText">正在解析谱面…</span><div class="track"></div></div>
@@ -367,7 +367,7 @@
       也可以点顶部「导入」选 chart.json / 资源包 zip / .pez<br />
       放置模式点一下放音符 · 选择模式拖动滚动、点选拖物件 · 右键放关键帧或删除
     </div>
-    <div id="status">正在启动</div>
+    <div id="status">正在启动：加载引擎与资源…</div>
     <div id="menu"></div>
 
     <div id="bar">
@@ -378,5 +378,14 @@
       <span id="fps"></span>
     </div>
    </div>
+    <script>
+      // 卡在启动时至少告诉用户卡在哪：模块没跑起来（老浏览器不支持）和资源慢要分开
+      setTimeout(function () {
+        var el = document.getElementById('status');
+        if (!window.__model && el && !el.dataset.error) {
+          el.textContent = '还在启动：资源下载或解析偏慢，请再等一会儿（弱网首次要拉 1 MB 皮肤包）';
+        }
+      }, 12000);
+    </script>
   </body>
 </html>
