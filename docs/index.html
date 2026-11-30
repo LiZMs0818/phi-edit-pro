@@ -26,13 +26,13 @@
       }
       html { overflow-x: auto; overflow-y: hidden; overscroll-behavior: none; -webkit-overflow-scrolling: touch; }
       body { overflow: visible; overscroll-behavior: none; -webkit-overflow-scrolling: touch; }
-      /* 固定桌面尺寸，硬撑：窄屏不重排，靠滚动条 */
+      /* 桌面尺寸兜底：大屏还是 1024×640，小屏（手机横屏）按屏宽屏高等比缩到能完整显示 */
       #app {
         position: relative;
         width: 100%;
         height: 100%;
-        min-width: 1024px;
-        min-height: 640px;
+        min-width: min(1024px, 100%);
+        min-height: min(640px, 100%);
       }
       /* 平板竖屏：屏宽本来就够写，放开最小宽度按屏宽排，不留横向滚动 */
       @media (orientation: portrait) and (min-width: 700px) {
